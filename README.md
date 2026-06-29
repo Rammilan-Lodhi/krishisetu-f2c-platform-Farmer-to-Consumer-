@@ -5,17 +5,6 @@
 
 ---
 
-## 🔐 Demo Accounts (after seeding)
-
-| Role     | Email             | Password |
-| -------- | ----------------- | -------- |
-| Farmer   | farmer@test.com   | 123456   |
-| Consumer | consumer@test.com | 123456   |
-| Delivery | delivery@test.com | 123456   |
-| Admin    | admin@test.com    | 123456   |
-
----
-
 ## ✅ Features
 
 - **Role-Based Access** — Farmer, Consumer, Delivery Partner, Admin
