@@ -5,6 +5,17 @@
 
 ---
 
+## 🔐 Demo Accounts (after seeding)
+
+| Role     | Email             | Password |
+| -------- | ----------------- | -------- |
+| Farmer   | farmer@test.com   | 123456   |
+| Consumer | consumer@test.com | 123456   |
+| Delivery | delivery@test.com | 123456   |
+| Admin    | admin@test.com    | 123456   |
+
+---
+
 ## ✅ Features
 
 - **Role-Based Access** — Farmer, Consumer, Delivery Partner, Admin
@@ -12,8 +23,7 @@
 - **Live Mandi Ticker** — Simulated real-time crop price feed
 - **Escrow Payments** — Stripe integration with escrow workflow
 - **Real-time Tracking** — Socket.IO live order tracking + Leaflet maps
-- **Voice Input** — Web Speech API for Hindi/English product listing
-- **Multilingual** — English + Hindi (react-i18next)
+- **Voice Input** — Web Speech API for Hindi/English product
 - **Dark Mode** — Full dark mode support
 - **Wishlist** — Consumer product wishlist
 - **Analytics** — Recharts dashboards for all roles
@@ -108,4 +118,4 @@ Use any future expiry date and any 3-digit CVV.
 
 ---
 
-Built with ❤️ for Hackathon — KrishiSetu © 2024
+Built with ❤️ for Hackathon — KrishiSetu © 2026
